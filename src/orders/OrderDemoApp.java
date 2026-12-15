@@ -14,6 +14,11 @@ public class OrderDemoApp {
         orderPositions.add(op);
         orderPositions.add(op2);
 
+        OrderPosition[] orderPositionsArray = new OrderPosition[2];
+        orderPositionsArray[0] = op;
+        orderPositionsArray[1] = op2;
+
+
         Order order = new Order("AT123456", orderPositions);
         order.printOrder();
 
